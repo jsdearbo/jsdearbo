@@ -1,40 +1,31 @@
-# Jake Dearborn
 
-PhD candidate in Molecular Biology working at the intersection of **computational biology, regulatory genomics, RNA splicing, and machine learning**.
+# Jake Dearborn, PhD
 
-I build **sequence-to-function models**, **RNA-seq / splicing analysis pipelines**, and **interpretable ML workflows** to study how genomic sequence encodes splicing regulation and immune-cell-specific transcript variation.
+I'm a computational biologist working at the intersection of genomics, RNA biology, and machine learning. I'm currently a **Scientist III at Boehringer Ingelheim**, working with large-scale spatial and single-cell transcriptomics data to study inflammatory disease.
 
-I am currently seeking roles in:
-- Computational Biology
-- Machine Learning for Genomics / Biology
-- Bioinformatics
-- Scientific ML / Research Engineering
+My doctoral research at the University of Vermont focused on **RNA splicing regulation and genomic deep learning**. I've worked on understanding how sequence influences RNA processing, adapting genomic foundation models such as Borzoi to predict alternative splicing, and investigating what these models learn about regulatory biology.
 
-## Current focus
-- Alternative splicing regulation in immune systems
-- Fine-tuning genomic foundation models for splicing prediction
-- RNA-seq and splicing label generation pipelines
-- Attribution, motif discovery, and model interpretation
-- Reproducible analysis and training workflows for large genomics datasets
+I'm particularly interested in **biological sequence modeling, interpretable machine learning, and developing computational methods that connect molecular mechanisms with biological function**.
 
-## Featured work
-- **[Personal website](https://jsdearbo.github.io/)** — portfolio, project summaries, publications, and CV
-- **`sequence_to_function_model_tools`** — tooling for sequence-based regulatory genomics modeling
-- **Selected RNA-seq / splicing analysis repositories** — pipelines and analysis workflows from transcriptomics projects
+## Research & Technical Interests
 
-## Technical areas
-**ML / Engineering**
-PyTorch · PyTorch Lightning · foundation model fine-tuning · interpretability · HPC / SLURM · reproducible workflows
+- **Genomic deep learning:** Sequence-to-function modeling, foundation model adaptation, PyTorch, representation learning
+- **RNA biology:** Alternative splicing, RNA processing, regulatory genomics, transcriptomics
+- **Single-cell & spatial genomics:** scRNA-seq, spatial transcriptomics, data integration, cell-type annotation
+- **Model evaluation & interpretation:** Feature attribution, motif discovery, biological validation, benchmarking
+- **Scientific computing:** Python, R, PyTorch Lightning, HPC/SLURM, Git, reproducible workflows
 
-**Computational Biology**
-RNA-seq · scRNA-seq · alternative splicing · STAR · StringTie · rMATS · regulatory genomics
+## Selected Work
 
-## Links
-- Website: [jsdearbo.github.io](https://jsdearbo.github.io/)
-- GitHub: [@jsdearbo](https://github.com/jsdearbo)
-- LinkedIn: [Jake Dearborn](https://www.linkedin.com/in/jake-dearborn-15408652/)
-- Email: jakedearborn@gmail.com
+- **[Personal website](https://jsdearbo.github.io/)** — Research projects, publications, and CV
+- **`sequence_to_function_model_tools`** — Tools for sequence-based regulatory genomics modeling
+- **RNA-seq and splicing analysis** — Computational workflows for processing transcriptomic data and studying alternative splicing
 
-## Notes
-Most of my current work centers on **RNA splicing regulation, immune transcriptomics, and interpretable deep learning for genomics**.  
-If you're hiring in computational biology or ML for biology, feel free to reach out.
+## Research Publications
+
+- **Learning and probing sequence representations of immune cell alternative splicing** — MLCB 2026
+- **Programmed Delayed Splicing: A Mechanism for Timed Inflammatory Gene Expression** — eLife Reviewed Preprint
+
+## Connect
+
+[Website](https://jsdearbo.github.io/) · [LinkedIn](https://www.linkedin.com/in/jake-dearborn-15408652/) · [Email](mailto:jakedearborn@gmail.com)
